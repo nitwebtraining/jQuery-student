@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/css/select2.min.css"
+        integrity="sha512-nMNlpuaDPrqlEls3IX/Q56H36qvBASwb3ipuo3MxeWbsQB1881ox0cRv7UPTgBlriqoynt35KjEwgGUeUXIPnw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- Toastr CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
+
+    <!-- Toastr JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+    <style>
+        .js-example-basic-single {
+            width: 400px;
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <button id="showToast">Show Toast</button>
+
+    <script>
+        $("#showToast").click(function () {
+            toastr.success("Data saved successfully!", "Success");
+        });
+    </script>
+    <select class="js-example-basic-single" name="state">
+        <option value="AL">Alabama</option>
+        <option value="WY">Wyoming</option>
+        <option value="WY">Wyoming</option>
+        <option value="WY">Wyoming</option>
+        <option value="AL">Alabama</option>
+        <option value="WY">Wyoming</option>
+        <option value="WY">Wyoming</option>
+        <option value="WY">Wyoming</option>
+        <option value="AL">Alabama</option>
+        <option value="WY">Wyoming</option>
+        <option value="WY">Wyoming</option>
+        <option value="WY">Wyoming</option>
+        <option value="AL">Alabama</option>
+        <option value="WY">Wyoming</option>
+        <option value="WY">Wyoming</option>
+        <option value="WY">Wyoming</option>
+        <option value="AL">Alabama</option>
+        <option value="WY">Dhaka</option>
+        <option value="WY">Wyoming</option>
+        <option value="WY">Wyoming</option>
+    </select>
+    <input type="file" id="fileupload">
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/js/select2.min.js"
+        integrity="sha512-2ImtlRlf2VVmiGZsjm9bEyhjGW4dU7B6TNwh/hx/iSByxNENtj3WVE6o/9Lj4TJeVXPi4bnOIMXFIJJAeufa0A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+    <script src="node_modules/blueimp-file-upload/js/jquery.fileupload.js"></script>
+    <script>
+        $(document).ready(function () {
+            $('.js-example-basic-single').select2();
+            $('#fileupload').fileupload();
+        });
+
+
+    </script>
+</body>
+
+</html>
